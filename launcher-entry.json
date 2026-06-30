@@ -1,0 +1,22 @@
+{
+  "name": "qwen3-235b",
+  "backend": "llamacpp",
+  "extra_args": [
+    "--fit",
+    "--fit-margin",
+    "2048",
+    "-fa",
+    "on",
+    "--run-time-repack",
+    "-t",
+    "16",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-mmap",
+    "-c",
+    "4096"
+  ],
+  "note": "Qwen3-235B-A22B (the quant-to-VRAM case study)"
+}
